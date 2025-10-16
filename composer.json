@@ -1,0 +1,17 @@
+{
+    "name": "root/myapp",
+    "type": "project",
+    "autoload": {
+        "psr-4": {
+            "TakeHome\\TicketGrouping\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Jordan Samouh"
+        }
+    ],
+    "require": {
+        "indykoning/php-jsonl": "^1.1"
+    }
+}
